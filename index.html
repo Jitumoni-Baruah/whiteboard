@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NOVA-jitumoni | Workspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="toolbar" class="glass-dock">
+        <div class="brand">NOVA<span style="color:#fff;">-Jitumoni</span></div>
+        <input type="color" id="colorPicker" value="#d4af37">
+        <input type="range" id="lineWidth" min="1" max="20" value="3">
+        <div class="btn-group">
+            <button onclick="setTool('pen')">✏️</button>
+            <button onclick="setTool('eraser')">🧽</button>
+        </div>
+        <select id="bgPicker" onchange="changeBg(this.value)">
+            <option value="#050505">Obsidian</option>
+            <option value="#ffffff">Classic White</option>
+            <option value="#1a1a1a">Slate</option>
+        </select>
+        <button onclick="saveBoard()" class="action-btn">Download</button>
+        <button onclick="clearBoard()" style="color:red;">✕</button>
+    </div>
+    <canvas id="whiteboard"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
